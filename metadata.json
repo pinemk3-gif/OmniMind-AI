@@ -1,0 +1,7 @@
+{
+  "name": "OmniMind AI",
+  "description": "深い推論、リアルタイムWeb検索、場所の検索、即時の応答が可能な、世界クラスのマルチモーダルAIアシスタントです。インターネット文化、論理、多彩なコンテンツ作成に特化しています。",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
